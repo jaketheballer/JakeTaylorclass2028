@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jake Taylor — Basketball | Class of 2027</title>
+  <meta name="description" content="Jake Taylor — High school basketball player. Highlights, stats, and contact info for coaches." />
+  <style>
+    :root{
+      --accent:#0b6efd;
+      --muted:#666;
+      --bg:#f7f8fb;
+      --card:#fff;
+      --maxw:980px;
+      --radius:14px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%;}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#f7f8fb 0%, #eef2ff 100%);
+      color:#111;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      justify-content:center;
+      padding:32px 16px;
+    }
+    .wrap{width:100%;max-width:var(--maxw);}
+
+    header.hero{
+      background:var(--card);
+      padding:28px;
+      border-radius:var(--radius);
+      display:flex;
+      gap:22px;
+      align-items:center;
+      box-shadow:0 6px 30px rgba(15,23,42,0.06);
+    }
+    .photo{
+      width:140px;height:140px;border-radius:10px;background:#ddd;flex:0 0 140px;display:flex;align-items:center;justify-content:center;font-weight:700;color:#888;
+      overflow:hidden;
+    }
+    .photo img{width:100%;height:100%;object-fit:cover;display:block;}
+    .hero h1{margin:0;font-size:28px;}
+    .hero p.lead{margin:6px 0 0;color:var(--muted);}
+    .tag{margin-top:8px;color:var(--accent);font-weight:600;}
+
+    .grid{display:grid;grid-template-columns:2fr 1fr;gap:18px;margin-top:18px;}
+    @media (max-width:900px){ .grid{grid-template-columns:1fr;} .hero{flex-direction:row;} }
+
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 24px rgba(15,23,42,0.04);}
+    h2{margin:0 0 10px 0;font-size:18px;}
+    .stats{display:flex;gap:12px;flex-wrap:wrap}
+    .stat{background:#f3f6ff;padding:10px 12px;border-radius:10px;font-weight:600}
+    .bio p{color:var(--muted);margin:0 0 8px 0;line-height:1.45}
+    .achieve li{margin-bottom:8px}
+
+    .video-wrapper{position:relative;padding-top:56.25%;border-radius:10px;overflow:hidden;background:#000}
+    .video-wrapper iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+
+    .contact form{display:flex;flex-direction:column;gap:10px}
+    .contact input,.contact textarea{padding:10px;border-radius:8px;border:1px solid #e5e7eb;font-size:14px}
+    .btn{background:var(--accent);color:#fff;padding:10px 12px;border-radius:9px;border:0;font-weight:700;cursor:pointer}
+    .small{font-size:13px;color:var(--muted)}
+
+    footer{margin-top:16px;text-align:center;color:var(--muted);font-size:13px;}
+    .socials{display:flex;gap:10px;margin-top:8px}
+    .socials a{padding:8px 10px;background:#f3f6ff;border-radius:8px;text-decoration:none;color:var(--accent);font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- HERO -->
+    <header class="hero card" role="banner">
+      <div class="photo" id="player-photo">
+        <!-- Replace with a real image -->
+        <img src="https://via.placeholder.com/400x400.png?text=Jake+Taylor" alt="Jake Taylor">
+      </div>
+      <div style="flex:1">
+        <h1>Jake Taylor</h1>
+        <p class="lead">6'4" | Shooting Guard / Wing — Class of 2027</p>
+        <div class="tag">Two-way scorer • Lockdown defender • High basketball IQ</div>
+        <div class="socials" style="margin-top:12px">
+          <a href="#" target="_blank">YouTube</a>
+          <a href="#" target="_blank">Instagram</a>
+          <a href="#" target="_blank">Hudl</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- MAIN -->
+      <main>
+        <section class="card" aria-labelledby="highlights">
+          <h2 id="highlights">Highlight Reel</h2>
+          <p class="small">Best plays compilation — keep this clip between 1:30 and 3:00 for coach views.</p>
+          <div class="video-wrapper" style="margin-top:12px">
+            <!-- Replace src with actual YouTube or Hudl embed -->
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID_HERE" title="Jake Taylor Highlights" allowfullscreen></iframe>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:14px" aria-labelledby="academics">
+          <h2 id="academics">Academics & Profile</h2>
+          <div class="bio">
+            <p><strong>School:</strong> Lincoln High School — City, State</p>
+            <p><strong>Graduation:</strong> Class of 2027</p>
+            <p><strong>GPA:</strong> 3.8 (unweighted) — replace with actual</p>
+            <p><strong>Coach contact:</strong> Coach Name — (555) 555-5555</p>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top:14px" aria-labelledby="achievements">
+          <h2 id="achievements">Achievements</h2>
+          <ul class="achieve">
+            <li>All-District First Team — 2024</li>
+            <li>Team Captain — 2023–2024</li>
+            <li>AAU Team — [Team Name]</li>
+          </ul>
+        </section>
+      </main>
+
+      <!-- SIDEBAR -->
+      <aside>
+        <section class="card" aria-labelledby="stats">
+          <h2 id="stats">Key Stats (Season)</h2>
+          <div class="stats" style="margin-top:8px">
+            <div class="stat">PPG: 18.4</div>
+            <div class="stat">RPG: 5.3</div>
+            <div class="stat">APG: 3.1</div>
+            <div class="stat">SPG: 1.7</div>
+            <div class="stat">FG%: 48%</div>
+            <div class="stat">3PT%: 39%</div>
+          </div>
+          <p class="small" style="margin-top:10px">Update these numbers after each game for accuracy.</p>
+        </section>
+
+        <section class="card contact" style="margin-top:14px" aria-labelledby="contact">
+          <h2 id="contact">Contact (For Coaches)</h2>
+          <p class="small">All inquiries go to a parent-managed email to protect privacy.</p>
+          <form id="contactForm" aria-label="Contact form for coaches">
+            <input id="name" placeholder="Your name (Coach/Recruiter)" required>
+            <input id="affil" placeholder="Affiliation / School / Team" required>
+            <textarea id="message" rows="5" placeholder="Message & interest (be concise)" required></textarea>
+            <button class="btn" type="submit">Send to Parent Email</button>
+          </form>
+          <p class="small" style="margin-top:8px">Parent-managed email: <strong id="parent-email">parent@example.com</strong></p>
+        </section>
+
+        <section class="card" style="margin-top:14px" aria-labelledby="bio">
+          <h2 id="bio">Quick Bio</h2>
+          <p class="small">Jake Taylor — versatile wing with shooting range, strong on-ball defense, and leadership experience as team captain. Class of 2027.</p>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="card" style="margin-top:18px">
+      <p class="small">Privacy: This site is managed by a parent/guardian. Location & scheduling are not posted publicly for safety.</p>
+      <p class="small">© Jake Taylor • Class of 2027</p>
+    </footer>
+
+  </div>
+
+  <script>
+    // Replace parentEmail var with the parent's email before using the contact form
+    const parentEmail = "parent@example.com"; // <-- replace with parent-managed email
+    document.getElementById('parent-email').textContent = parentEmail;
+
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const affil = document.getElementById('affil').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if(!name || !affil || !message){ alert('Please complete all fields.'); return; }
+
+      const subject = encodeURIComponent('Recruiting inquiry: Jake Taylor');
+      const body = encodeURIComponent(
+        `From: ${name}\nAffiliation: ${affil}\n\nMessage:\n${message}\n\n--\nSent from Jake Taylor recruiting site.`
+      );
+
+      // Use mailto to open the parent's email client; it's a simple, parent-managed contact method.
+      window.location.href = `mailto:${parentEmail}?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
